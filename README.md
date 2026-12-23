@@ -1,7 +1,8 @@
 # Лендинг свадебного фотографа
 
 Демонстрационный одностраничный сайт без сборки: `index.html`, `styles.css`, `script.js`.
-Живая версия: https://tabot1971-ux.github.io/svadebnyj-fotograf/
+Репозиторий: https://github.com/tabot1971-ux/svadebnyj-fotograf (приватный, GitHub Pages отключён —
+сайт пока не опубликован, см. раздел «Публикация»).
 
 ## Структура
 
@@ -71,9 +72,16 @@
 
 ## Публикация
 
-Репозиторий: https://github.com/tabot1971-ux/svadebnyj-fotograf (публичный).
-GitHub Pages включён в режиме «Deploy from a branch»: источник — ветка `main`, папка `/` (корень).
-Каждый пуш в `main` автоматически пересобирает сайт (обычно 1–2 минуты).
+Сейчас репозиторий **приватный**, GitHub Pages отключён: на бесплатном тарифе Pages работает только
+с публичными репозиториями. Сайт по адресу `https://tabot1971-ux.github.io/svadebnyj-fotograf/`
+не открывается (404).
+
+Чтобы опубликовать снова:
+1. Сделать репозиторий публичным (Settings → General → Danger Zone → Change visibility).
+2. Включить Pages: Settings → Pages → Source «Deploy from a branch», ветка `main`, папка `/`.
+   Или через CLI: `gh api -X POST repos/tabot1971-ux/svadebnyj-fotograf/pages --input pages.json`
+   с телом `{"source":{"branch":"main","path":"/"}}`.
+3. Через 1–2 минуты сайт будет доступен по прежнему адресу; следующие пуши в `main` обновляют его автоматически.
 
 ## Проверка локально
 
