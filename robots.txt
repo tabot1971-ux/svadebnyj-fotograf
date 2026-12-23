@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tabot1971-ux.github.io/svadebnyj-fotograf/sitemap.xml

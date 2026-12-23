@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5e4438"/><stop offset=".55" stop-color="#9a6c50"/><stop offset="1" stop-color="#d9ab83"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g fill="#ffdda6" opacity=".55" filter="url(#soft)">
+    <circle cx="170" cy="170" r="34"/><circle cx="430" cy="120" r="26"/><circle cx="700" cy="180" r="38"/>
+    <circle cx="980" cy="130" r="28"/><circle cx="1090" cy="300" r="22"/><circle cx="90" cy="360" r="24"/>
+  </g>
+  <g fill="#33241c" opacity=".55" filter="url(#soft)">
+    <circle cx="220" cy="470" r="66"/><circle cx="440" cy="450" r="70"/><circle cx="680" cy="460" r="64"/>
+    <circle cx="910" cy="445" r="68"/><circle cx="1080" cy="480" r="60"/>
+    <path d="M120 900 Q160 560 300 560 Q380 560 420 900Z"/>
+    <path d="M350 900 Q400 540 540 540 Q620 540 660 900Z"/>
+    <path d="M600 900 Q650 560 790 560 Q870 560 910 900Z"/>
+    <path d="M840 900 Q890 550 1030 550 Q1110 550 1150 900Z"/>
+  </g>
+  <ellipse cx="600" cy="760" rx="620" ry="150" fill="#f0dcc2" opacity=".5" filter="url(#soft)"/>
+  <rect width="1200" height="900" fill="#000" filter="url(#grain)" opacity=".1"/>
+</svg>

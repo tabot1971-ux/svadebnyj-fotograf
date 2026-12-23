@@ -1,0 +1,9 @@
+# Личные файлы, не для публикации
+reference
+reference.*
+
+# Служебное
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp

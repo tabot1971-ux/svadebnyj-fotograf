@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f2ec">
+  <title>Страница не найдена — Свадебный фотограф</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .nf {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .nf__inner { max-width: 620px; }
+    .nf .eyebrow { justify-content: center; }
+    .nf__title {
+      margin-top: 22px;
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 500;
+      line-height: 1;
+    }
+    .nf__title em { color: var(--accent); font-weight: 400; }
+    .nf__text { max-width: 420px; margin: 24px auto 36px; color: var(--muted); line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <div class="nf__inner">
+      <p class="eyebrow"><span class="eyebrow__line"></span> Ошибка 404</p>
+      <h1 class="nf__title">Такой страницы <em>нет</em></h1>
+      <p class="nf__text">Возможно, ссылка устарела или в адресе опечатка. Вернитесь на главную — там всё на месте.</p>
+      <a class="btn btn--dark" href="./">На главную <span aria-hidden="true">↗</span></a>
+    </div>
+  </main>
+</body>
+</html>
