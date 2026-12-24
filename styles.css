@@ -379,7 +379,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .hero__scroll span { display: block; width: 46px; height: 1px; background: var(--muted); }
 
 .hero__media { min-height: 100vh; }
-.hero__media img { object-position: center top; }
+.hero__media img { object-position: center 38%; }
 .hero__badge {
   position: absolute;
   left: 32px;
