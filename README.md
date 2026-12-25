@@ -3,8 +3,8 @@
 Демонстрационный одностраничный сайт без сборки: `index.html`, `styles.css`, `script.js`.
 К лендингу подключены приём заявок в Google Таблицу и Telegram-бот `@svadebny_foto_bot`
 (см. папку `bot/` и кейс `bot/README.md`).
-Репозиторий: https://github.com/tabot1971-ux/svadebnyj-fotograf (приватный, GitHub Pages отключён —
-сайт пока не опубликован, см. раздел «Публикация»).
+Репозиторий: https://github.com/tabot1971-ux/svadebnyj-fotograf (публичный).
+Сайт опубликован на GitHub Pages: https://tabot1971-ux.github.io/svadebnyj-fotograf/
 
 ## Структура
 
@@ -96,16 +96,13 @@
 
 ## Публикация
 
-Сейчас репозиторий **приватный**, GitHub Pages отключён: на бесплатном тарифе Pages работает только
-с публичными репозиториями. Сайт по адресу `https://tabot1971-ux.github.io/svadebnyj-fotograf/`
-не открывается (404).
+Репозиторий **публичный**, GitHub Pages включён (Settings → Pages → Deploy from a branch:
+ветка `main`, папка `/ (root)`).
+Сайт: **https://tabot1971-ux.github.io/svadebnyj-fotograf/**
+Каждый пуш в `main` автоматически обновляет сайт через 1–2 минуты.
 
-Чтобы опубликовать снова:
-1. Сделать репозиторий публичным (Settings → General → Danger Zone → Change visibility).
-2. Включить Pages: Settings → Pages → Source «Deploy from a branch», ветка `main`, папка `/`.
-   Или через CLI: `gh api -X POST repos/tabot1971-ux/svadebnyj-fotograf/pages --input pages.json`
-   с телом `{"source":{"branch":"main","path":"/"}}`.
-3. Через 1–2 минуты сайт будет доступен по прежнему адресу; следующие пуши в `main` обновляют его автоматически.
+Секретов в репозитории нет: токен бота и данные доступа хранятся в «Свойствах скрипта»
+Google Apps Script и в секрете Cloudflare Worker (`GAS_URL`). Подробнее — `bot/README.md`.
 
 ## Проверка локально
 
