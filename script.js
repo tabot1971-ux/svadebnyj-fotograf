@@ -5,7 +5,7 @@
 document.documentElement.classList.add("js");
 
 /* Замените на свой URL из Google Apps Script (если используете другую таблицу). */
-const LEADS_ENDPOINT = "https://script.google.com/macros/s/AKfycbykCMXQPuaHbrrCsNne_CthAWeiIntAiko3jYZz0uDUSK9GOULeikwPWZ540E81xSJWbg/exec";
+const LEADS_ENDPOINT = "https://script.google.com/macros/s/AKfycbw2dCkcM4QIzxXls_lR0moqgKVj9c3Rn7zYeY1eh7RjAZyfjJUVzTnzbOhRrCkbDYScrg/exec";
 
 const header = document.getElementById("siteHeader");
 const burger = document.getElementById("burger");

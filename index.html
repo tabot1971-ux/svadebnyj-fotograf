@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="assets/img/photos/hero.jpg?v=7" fetchpriority="high">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=18">
 
   <script type="application/ld+json">
   {
@@ -177,7 +177,7 @@
     <section class="hero" id="hero">
       <div class="hero__content">
         <div class="container hero__inner">
-          <p class="eyebrow reveal">Свадебный фотограф · Москва и Подмосковье</p>
+          <p class="eyebrow reveal">Свадебный фотограф · Москва и Подмосковье · Демо-проект</p>
           <h1 class="hero__title reveal" style="--delay:.08s">
             Свадебные фотографии,<br>
             на которых вы — <em>настоящие.</em>
@@ -211,7 +211,8 @@
     </section>
 
     <!-- ============ GALLERY ============ -->
-    <section class="section gallery" id="gallery">
+    <section class="gallery" id="gallery">
+      <div class="gallery__slide gallery__slide--chapters">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow"><span class="eyebrow__line"></span> 01 / Галерея</p>
@@ -220,9 +221,9 @@
         </div>
 
         <div class="gallery__grid">
-          <figure class="gallery-item gallery-item--a reveal" data-lightbox data-full="assets/img/photos/morning.jpg?v=2" tabindex="0" role="button" aria-label="Открыть фото: Утро невесты">
+          <figure class="gallery-item gallery-item--a reveal" data-lightbox data-full="assets/img/photos/morning.jpg?v=8" tabindex="0" role="button" aria-label="Открыть фото: Утро невесты">
             <div class="gallery-item__media image-frame" data-fallback>
-              <img src="assets/img/photos/morning.jpg?v=2" alt="Невеста в белом халате держит свадебное платье у окна, на столике шампанское, туфли и белые розы" loading="lazy" decoding="async">
+              <img src="assets/img/photos/morning.jpg?v=8" alt="Невеста в кружевном платье с фатой улыбается у окна, глядя через плечо" loading="lazy" decoding="async">
               <span class="gallery-item__num">01</span>
             </div>
             <figcaption>
@@ -242,75 +243,95 @@
             </figcaption>
           </figure>
 
-          <figure class="gallery-item gallery-item--c reveal" data-lightbox data-full="assets/img/photos/banquet.jpg?v=5" tabindex="0" role="button" aria-label="Открыть фото: Банкет">
+          <figure class="gallery-item gallery-item--c reveal" data-lightbox data-full="assets/img/photos/details.jpg?v=4" style="--delay:.1s" tabindex="0" role="button" aria-label="Открыть фото: Love Story">
             <div class="gallery-item__media image-frame" data-fallback>
-              <img src="assets/img/photos/banquet.jpg?v=5" alt="Невеста в кружевном платье с бокалом шампанского произносит тост на банкете в зале с хрустальной люстрой, жених и гости улыбаются" loading="lazy" decoding="async">
+              <img src="assets/img/photos/details.jpg?v=4" alt="Молодожёны под фатой обнимаются в золотистом поле на закате" loading="lazy" decoding="async">
               <span class="gallery-item__num">03</span>
+            </div>
+            <figcaption>
+              <h3>Love Story</h3>
+              <p>сама природа устроила им декорации в этот день.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--d reveal" data-lightbox data-full="assets/img/photos/banquet.jpg?v=9" tabindex="0" role="button" aria-label="Открыть фото: Банкет">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/banquet.jpg?v=9" alt="Молодожёны с бокалами шампанского на банкете в зале с хрустальной люстрой; улыбающиеся гости поднимают бокалы, на окнах кремовые портьеры" loading="lazy" decoding="async">
+              <span class="gallery-item__num">04</span>
             </div>
             <figcaption>
               <h3>Банкет</h3>
               <p>ловлю вайб, пока вы обнимаете родителей и смеётесь с друзьями.</p>
             </figcaption>
           </figure>
-
-          <figure class="gallery-item gallery-item--d reveal" data-lightbox data-full="assets/img/photos/details.jpg?v=4" style="--delay:.1s" tabindex="0" role="button" aria-label="Открыть фото: Love Story">
-            <div class="gallery-item__media image-frame" data-fallback>
-              <img src="assets/img/photos/details.jpg?v=4" alt="Молодожёны под фатой обнимаются в золотистом поле на закате" loading="lazy" decoding="async">
-              <span class="gallery-item__num">04</span>
-            </div>
-            <figcaption>
-              <h3>Love Story</h3>
-              <p>объятия в поле на закате — о любви без лишних слов.</p>
-            </figcaption>
-          </figure>
         </div>
+      </div>
+      </div>
 
+      <div class="gallery__slide gallery__slide--moments">
+      <div class="container">
         <div class="gallery__more reveal">
           <p class="gallery__more-title">Мгновения между кадрами</p>
           <p class="gallery__more-note">Наведите на фото или откройте его — это та же история, только ближе.</p>
         </div>
 
-        <div class="gallery__strip">
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Утро невесты — полёт платья и белые туфли" data-full="assets/img/photos/thumb-01.jpg?v=2" tabindex="0" role="button" aria-label="Открыть фото: невеста на кровати с разлетающимся платьем">
-            <img src="assets/img/photos/thumb-01.jpg?v=2" alt="Счастливая невеста в кружевном платье на кровати с разлетающимся подолом, рядом белые туфли" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Утро невесты</span>
+        <div class="moments moments--4">
+          <figure class="gallery-item gallery-item--moment gallery-item--m1 reveal" data-lightbox data-caption="Утро невесты — счастье нельзя спрятать, оно смеётся во весь голос" data-full="assets/img/photos/thumb-01.jpg?v=3" tabindex="0" role="button" aria-label="Открыть фото: смеющаяся невеста с букетом">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/thumb-01.jpg?v=3" alt="Смеющаяся невеста в белом платье и фате с букетом роз в светлой спальне у окна со шторами" loading="lazy" decoding="async">
+              <span class="gallery-thumb__label">Утро невесты</span>
+            </div>
           </figure>
 
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Церемония — цветочные композиции и оформление площадки" data-full="assets/img/photos/thumb-02.jpg?v=4" tabindex="0" role="button" aria-label="Открыть фото: оформление зоны церемонии">
-            <img src="assets/img/photos/thumb-02.jpg?v=4" alt="Цветочные композиции из роз со свечами в зоне церемонии, на фоне арка и стулья для гостей" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Церемония</span>
+          <figure class="gallery-item gallery-item--moment gallery-item--m2 reveal" data-lightbox data-caption="Церемония — белые розы, свечи и лёгкое волнение перед началом" data-full="assets/img/photos/thumb-02.jpg?v=4" tabindex="0" role="button" aria-label="Открыть фото: оформление зоны церемонии">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/thumb-02.jpg?v=4" alt="Цветочные композиции из роз со свечами в зоне церемонии, на фоне арка и стулья для гостей" loading="lazy" decoding="async">
+              <span class="gallery-thumb__label">Церемония</span>
+            </div>
           </figure>
 
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Банкет — первый тост и улыбки гостей" data-full="assets/img/photos/thumb-03.jpg?v=3" tabindex="0" role="button" aria-label="Открыть фото: тост на банкете">
-            <img src="assets/img/photos/thumb-03.jpg?v=3" alt="Гости поднимают бокалы шампанского на свадебном банкете за праздничным столом с цветами" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Банкет</span>
+          <figure class="gallery-item gallery-item--moment gallery-item--m3 reveal" data-lightbox data-caption="Один тост — тысяча пожеланий" data-full="assets/img/photos/thumb-03.jpg?v=4" tabindex="0" role="button" aria-label="Открыть фото: тост на банкете">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/thumb-03.jpg?v=4" alt="Гости поднимают бокалы шампанского в тосте, на фоне невеста с букетом и жених в тёмном костюме" loading="lazy" decoding="async">
+              <span class="gallery-thumb__label">Банкет</span>
+            </div>
           </figure>
 
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Банкет — первый танец в окружении близких" data-full="assets/img/photos/thumb-04.jpg?v=3" tabindex="0" role="button" aria-label="Открыть фото: первый танец">
-            <img src="assets/img/photos/thumb-04.jpg?v=3" alt="Жених и невеста танцуют первый танец под тёплыми гирляндами, гости смотрят и снимают на телефоны" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Банкет</span>
-          </figure>
-
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Детали — кольца, туфли и букет" data-full="assets/img/photos/thumb-05.jpg?v=3" tabindex="0" role="button" aria-label="Открыть фото: кольца, туфли и букет">
-            <img src="assets/img/photos/thumb-05.jpg?v=3" alt="Два золотых обручальных кольца на тёмном столе рядом с белыми туфлями и букетом белых роз" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Детали</span>
-          </figure>
-
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Детали — руки с кольцом" data-full="assets/img/photos/thumb-06.jpg?v=3" tabindex="0" role="button" aria-label="Открыть фото: руки с кольцом">
-            <img src="assets/img/photos/thumb-06.jpg?v=3" alt="Рука невесты с белым маникюром лежит на руке жениха с золотым кольцом, на переднем плане белые цветы" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Детали</span>
-          </figure>
-
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Детали — руки навстречу друг другу" data-full="assets/img/photos/thumb-08.jpg?v=5" tabindex="0" role="button" aria-label="Открыть фото: руки жениха и невесты навстречу друг другу">
-            <img src="assets/img/photos/thumb-08.jpg?v=5" alt="Руки жениха и невесты с обручальными кольцами тянутся навстречу друг другу на фоне белых штор" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Детали</span>
-          </figure>
-
-          <figure class="gallery-thumb reveal image-frame" data-fallback data-lightbox data-caption="Детали — бутоньерка и кольца" data-full="assets/img/photos/thumb-07.jpg?v=3" tabindex="0" role="button" aria-label="Открыть фото: бутоньерка и кольца">
-            <img src="assets/img/photos/thumb-07.jpg?v=3" alt="Бутоньерка из белых роз с эвкалиптом и два золотых кольца в петлице тёмного костюма жениха" loading="lazy" decoding="async">
-            <span class="gallery-thumb__label">Детали</span>
+          <figure class="gallery-item gallery-item--moment gallery-item--m4 reveal" data-lightbox data-caption="Танец двух сердец" data-full="assets/img/photos/thumb-04.jpg?v=4" tabindex="0" role="button" aria-label="Открыть фото: первый танец">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/thumb-04.jpg?v=4" alt="Жених и невеста танцуют первый танец в золотистом шатре, на фоне аплодируют гости" loading="lazy" decoding="async">
+              <span class="gallery-thumb__label">Банкет</span>
+            </div>
           </figure>
         </div>
+      </div>
+      </div>
+
+      <div class="gallery__slide gallery__slide--moments">
+      <div class="container">
+        <div class="moments moments--3">
+          <figure class="gallery-item gallery-item--moment gallery-item--m5 reveal" data-lightbox data-caption="Детали, в которых живёт любовь" data-full="assets/img/photos/thumb-05.jpg?v=4" tabindex="0" role="button" aria-label="Открыть фото: кольца и белые пионы">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/thumb-05.jpg?v=4" alt="Два золотых обручальных кольца в бежевой коробочке рядом с букетом белых пионов на подоконнике" loading="lazy" decoding="async">
+              <span class="gallery-thumb__label">Детали</span>
+            </div>
+          </figure>
+
+          <figure class="gallery-item gallery-item--moment gallery-item--m6 reveal" data-lightbox data-caption="Там, где начинается «мы»" data-full="assets/img/photos/thumb-06.jpg?v=4" tabindex="0" role="button" aria-label="Открыть фото: жених и невеста держатся за руки">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/thumb-06.jpg?v=4" alt="Рука невесты в кружевном рукаве с кольцом и рука жениха в тёмном костюме держатся за руки на фоне травы и тени пары" loading="lazy" decoding="async">
+              <span class="gallery-thumb__label">Детали</span>
+            </div>
+          </figure>
+
+          <figure class="gallery-item gallery-item--moment gallery-item--m7 reveal" data-lightbox data-caption="Маленькие детали большого дня" data-full="assets/img/photos/thumb-07.jpg?v=4" tabindex="0" role="button" aria-label="Открыть фото: бутоньерка на костюме жениха">
+            <div class="gallery-item__media image-frame" data-fallback>
+              <img src="assets/img/photos/thumb-07.jpg?v=4" alt="Бутоньерка из розовых роз и гипсофилы на лацкане тёмно-синего костюма жениха, слева размыто белое платье невесты" loading="lazy" decoding="async">
+              <span class="gallery-thumb__label">Детали</span>
+            </div>
+          </figure>
+        </div>
+      </div>
       </div>
     </section>
 
@@ -318,7 +339,7 @@
     <section class="section about" id="about">
       <div class="container about__grid">
         <div class="about__media reveal image-frame" data-fallback>
-          <img src="assets/img/photos/about.jpg" alt="Свадебный фотограф с камерой в руках на фоне парка у усадьбы" loading="lazy" decoding="async">
+          <img src="assets/img/photos/about.jpg?v=2" alt="Свадебный фотограф в тёмно-синей парке с камерой в руках на фоне осеннего парка и усадьбы с колоннами" loading="lazy" decoding="async">
           <div class="about__stamp"><span>Москва</span><span>и область</span></div>
         </div>
 
@@ -327,7 +348,7 @@
           <h2 class="section-title reveal" style="--delay:.06s">Фотограф,<br><em>который не командует</em></h2>
 
           <div class="about__copy reveal" style="--delay:.12s">
-            <p>Меня зовут <strong>[Имя]</strong>, и я снимаю свадьбы в Москве и Московской области.</p>
+            <p>Меня зовут <strong>Александр</strong>, и я снимаю свадьбы в Москве и Московской области.</p>
             <p>Я не художник, который будет просить вас замереть в неестественной позе ради «идеального кадра». Я — ваш визуальный организатор и надёжный друг на площадке.</p>
             <p>Моя задача — сделать так, чтобы вы вообще забыли о камере. Чтобы вместо мыслей «куда деть руки?» у вас в голове было только одно: «как же мне хорошо с этим человеком».</p>
             <p>Я работаю по договору, всегда нахожусь на связи и приезжаю на площадку заранее, чтобы изучить свет.</p>
@@ -494,13 +515,13 @@
         <div class="reviews__grid">
           <figure class="review reveal">
             <span class="review__quote" aria-hidden="true">“</span>
-            <blockquote>Я до последнего боялась камеры. [Имя] за 40 минут нашей предсвадебной съёмки сделал так, что я про неё забыла. На свадьбе я вообще не думала, как выгляжу. Фотографии получились живыми, мы на них — настоящие. Спасибо за наше спокойствие.</blockquote>
+            <blockquote>Я до последнего боялась камеры. Александр за 40 минут нашей предсвадебной съёмки сделал так, что я про неё забыла. На свадьбе я вообще не думала, как выгляжу. Фотографии получились живыми, мы на них — настоящие. Спасибо за наше спокойствие.</blockquote>
             <figcaption><span class="review__avatar">АМ</span><span>Анна и Михаил</span></figcaption>
           </figure>
 
           <figure class="review reveal" style="--delay:.1s">
             <span class="review__quote" aria-hidden="true">“</span>
-            <blockquote>Самый адекватный подрядчик из всей нашей команды. Чётко по таймингу, без лишней суеты, всегда на связи. А когда на банкете у ведущего что-то пошло не по плану, [Имя] просто спокойно продолжал снимать, заземляя всех вокруг. Это стоит своих денег.</blockquote>
+            <blockquote>Самый адекватный подрядчик из всей нашей команды. Чётко по таймингу, без лишней суеты, всегда на связи. А когда на банкете у ведущего что-то пошло не по плану, Александр просто спокойно продолжал снимать, заземляя всех вокруг. Это стоит своих денег.</blockquote>
             <figcaption><span class="review__avatar">ЕД</span><span>Екатерина и Денис</span></figcaption>
           </figure>
         </div>
@@ -578,12 +599,13 @@
           <h2 class="contact__title">Забронируйте дату<br>и получите <em>Love Story<br>в подарок</em></h2>
           <p>Места на летние даты 2027 года в популярных московских площадках (усадьбы, лофты, загородные клубы) разлетаются первыми. Чтобы забронировать вашу дату, нужно внести небольшую предоплату. Она фиксирует цену пакета и забирает этот день из календаря — я не приеду снимать кого-то другого.</p>
           <p>Давайте созвонимся на 15 минут. Я задам вопросы о вашем дне, расскажу, как мы можем встроить Love Story в ваш график (например, в одной из красивых локаций Подмосковья), и пришлю подробный бриф для подготовки. Никакой продажи в лоб, просто спокойный разговор двух взрослых людей.</p>
+          <a class="link-arrow link-arrow--light" href="https://t.me/svadebny_foto_bot?start=site" target="_blank" rel="noopener">Написать в Telegram <span aria-hidden="true">↗</span></a>
         </div>
 
         <div class="contact__form-wrap reveal" style="--delay:.1s">
           <form class="lead-form" id="leadForm" novalidate>
             <p class="lead-form__title">Оставьте заявку на звонок</p>
-            <p class="lead-form__hint">Позвоним по указанному номеру или напишем в Telegram</p>
+            <p class="lead-form__hint">Позвоним по указанному номеру или напишем в <a class="lead-form__link" href="https://t.me/svadebny_foto_bot?start=site" target="_blank" rel="noopener">Telegram</a></p>
 
             <div class="lead-form__package" id="formPackage" hidden>
               <span class="lead-form__package-label">Выбранный пакет</span>
@@ -664,7 +686,7 @@
         <a href="privacy.html">Политика конфиденциальности</a>
       </nav>
       <p class="footer__place">Москва и Московская область</p>
-      <p class="footer__copy">© <span id="year">2026</span> · Свадебная фотография · Демонстрационный проект</p>
+      <p class="footer__copy">© <span id="year">2026</span> · Свадебная фотография<br><span class="footer__note">Демонстрационный проект: фото, отзывы и цены — примеры.</span></p>
     </div>
   </footer>
 
@@ -685,6 +707,6 @@
     <button class="lightbox__nav lightbox__nav--next" type="button" id="lightboxNext" aria-label="Следующая фотография">→</button>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
