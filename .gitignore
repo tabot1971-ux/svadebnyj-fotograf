@@ -7,3 +7,6 @@ Thumbs.db
 desktop.ini
 .DS_Store
 *.tmp
+
+# личные заметки (не публикуются)
+portfolio.md
