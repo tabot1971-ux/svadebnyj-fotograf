@@ -90,7 +90,7 @@ function handleLead(e) {
         '📩 <b>Новая заявка с лендинга</b>',
         '👤 Имя: ' + escapeHtml(parts.name || '—'),
         '📞 Телефон: ' + escapeHtml(phone),
-        '🗓 Звонок: ' + escapeHtml((parts.callDate || '—') + (parts.callTime ? ', ' + parts.callTime : '')),
+        '🗓 Созвониться: ' + escapeHtml((parts.callDate || '—') + (parts.callTime ? ', ' + parts.callTime : '')),
         '📦 Пакет: ' + escapeHtml(parts.pkg || 'не выбран'),
         '📝 Комментарий: ' + escapeHtml(comment || '—'),
         '🌐 Страница: ' + escapeHtml(String(p.page || '—')),
@@ -236,7 +236,7 @@ function cmdLeads(adminChatId) {
   const rows = sheet.getRange(start, 1, last - start + 1, 8).getValues().reverse();
   const lines = rows.map(function(r, i) {
     return (i + 1) + ') ' + fmtLeadDate(r[0]) + ' — ' + (r[1] || '—') + ', ' + (r[2] || '—') +
-      '\n   Звонок: ' + fmtLeadDay(r[3]) + ', ' + fmtLeadTime(r[4]) +
+      '\n   Созвониться: ' + fmtLeadDay(r[3]) + ', ' + fmtLeadTime(r[4]) +
       ' · ' + (r[5] || '—') + ' · ' + (r[7] || '—');
   });
   sendMessage(adminChatId, '📋 <b>Последние заявки</b>\n\n' + escapeHtml(lines.join('\n\n')));
@@ -447,7 +447,7 @@ function finishLead(chatId, from, data) {
     '📩 <b>Новая заявка из Telegram-бота</b>',
     '👤 Имя: ' + escapeHtml(data.name || '—'),
     '📞 Телефон: ' + escapeHtml(data.phone || '—'),
-    '🗓 Звонок: ' + escapeHtml((data.callDate || '—') + ', ' + (data.callTime || '—')),
+    '🗓 Созвониться: ' + escapeHtml((data.callDate || '—') + ', ' + (data.callTime || '—')),
     '📦 Пакет: ' + escapeHtml(data.pkg || 'не выбран'),
     '📝 Комментарий: ' + escapeHtml(data.comment || '—'),
     '💬 Telegram: ' + escapeHtml(uname) + ' (chat_id ' + chatId + ')'
