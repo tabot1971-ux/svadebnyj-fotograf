@@ -176,7 +176,7 @@ function onBotMessage(msg) {
 
   if (/^\/start/i.test(text)) {
     clearState(chatId);
-    sendWelcome(chatId, firstName);
+    sendWelcome(chatId);
     return;
   }
   if (/^\/help/i.test(text)) {
@@ -295,11 +295,10 @@ function cmdReply(adminChatId, text) {
 /** Нажатие на кнопку под сообщением (callback_query) */
 function onBotCallback(cq) {
   const chatId = cq.message.chat.id;
-  const firstName = (cq.from && cq.from.first_name) ? cq.from.first_name : '';
   const data = String(cq.data || '');
   answerCallback(cq.id);
 
-  if (data === 'menu') { clearState(chatId); sendWelcome(chatId, firstName); return; }
+  if (data === 'menu') { clearState(chatId); sendWelcome(chatId); return; }
   if (data === 'packages') { sendPackages(chatId); return; }
   if (data === 'portfolio') { sendPortfolio(chatId); return; }
   if (data === 'contact') { sendContact(chatId); return; }
@@ -471,9 +470,8 @@ function backMenu() {
   return { inline_keyboard: [[{ text: '⬅️ В меню', callback_data: 'menu' }]] };
 }
 
-function sendWelcome(chatId, firstName) {
-  const hello = firstName ? 'Здравствуйте, ' + escapeHtml(firstName) + '! 👋' : 'Здравствуйте! 👋';
-  sendMessage(chatId, hello + '\n\nЯ — бот Александра, свадебного фотографа (Москва и Подмосковье).\n\nЗдесь можно посмотреть пакеты и цены, портфолио, задать вопрос или оставить заявку на звонок. Выберите пункт меню:', mainMenu());
+function sendWelcome(chatId) {
+  sendMessage(chatId, 'Здравствуйте! 👋\n\nЯ — бот Александра, свадебного фотографа (Москва и Подмосковье).\n\nЗдесь можно посмотреть пакеты и цены, портфолио, задать вопрос или оставить заявку на звонок. Выберите пункт меню:', mainMenu());
 }
 
 function sendPackages(chatId) {
