@@ -460,8 +460,8 @@ function finishLead(chatId, from, data) {
 function mainMenu() {
   return {
     inline_keyboard: [
-      [{ text: '📦 Пакеты и цены', callback_data: 'packages' }],
-      [{ text: '🖼 Портфолио', callback_data: 'portfolio' }, { text: '📅 Оставить заявку', callback_data: 'lead' }],
+      [{ text: '📅 Оставить заявку', callback_data: 'lead' }],
+      [{ text: '🖼 Портфолио', callback_data: 'portfolio' }, { text: '📦 Пакеты и цены', callback_data: 'packages' }],
       [{ text: '💬 Задать вопрос', callback_data: 'question' }, { text: '📞 Связаться', callback_data: 'contact' }]
     ]
   };
