@@ -16,7 +16,7 @@
 | `privacy.html` | Политика обработки персональных данных |
 | `404.html` | Страница ошибки для GitHub Pages |
 | `robots.txt`, `sitemap.xml` | Индексация сайта |
-| `assets/img/photos/` | Все фотографии сайта (14 файлов, JPG) |
+| `assets/img/photos/` | Все фотографии сайта (13 файлов, JPG) |
 | `assets/img/og.jpg` | Обложка для соцсетей (Open Graph, 1200×630) |
 | `assets/img/art-*.svg` | Локальные заглушки, если фото не загрузилось |
 | `assets/favicon.svg` | Иконка сайта (диафрагма; по мотивам Feather Icons, MIT) |
@@ -47,13 +47,11 @@
 | `thumb-05.jpg` | кольца в коробочке и белые пионы | Pexels |
 | `thumb-06.jpg` | жених и невеста держатся за руки, тени пары | Unsplash |
 | `thumb-07.jpg` | бутоньерка из розовых роз на костюме жениха, на фоне невеста | Unsplash |
-| `thumb-08.jpg` | не используется (убран из галереи) | Pinterest |
 
 Фото взяты из Unsplash и Pexels (Unsplash License и Pexels License — бесплатно, в том числе для
-коммерческого использования), из Wikimedia Commons (фон `hero.jpg`, CC BY-SA 3.0), из Pinterest
-(`thumb-08.jpg`, в разметке не используется — можно удалить) и сгенерированы в Gemini / Nano Banana 3
-(`banquet.jpg`, `about.jpg`, `thumb-01.jpg`) — для демонстрации. Для `hero.jpg` сохраните атрибуцию:
-фон — усадьба Архангельское, фото с Wikimedia Commons (CC BY-SA 3.0).
+коммерческого использования), из Wikimedia Commons (фон `hero.jpg`, CC BY-SA 3.0) и сгенерированы
+в Gemini / Nano Banana 3 (`banquet.jpg`, `about.jpg`, `thumb-01.jpg`) — для демонстрации.
+Для `hero.jpg` сохраните атрибуцию: фон — усадьба Архангельское, фото с Wikimedia Commons (CC BY-SA 3.0).
 
 ## Лицензии и атрибуция
 
